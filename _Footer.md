@@ -1,1 +1,1 @@
-bioinformatics.bact.wisc.edu
+For more information, please visit: [https://bioinformatics.bact.wisc.edu](https://bioinformatics.bact.wisc.edu)
