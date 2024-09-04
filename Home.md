@@ -8,4 +8,16 @@ While this guide assumes using CHTC's High Throughput Computing Servers for runn
 
 In terms of how to run analyses, understanding how environments (conda) and containers (docker, singularity, apptainer) work is useful whether you’re hoping to run analyses on your laptop or any remote server because they allow for reproducibility. 
 
+Overall table of contents:
+* Planning a computational project
+* Getting set-up with softwares to improve your workflow
+* Learning how to use the command line
+* Getting started with CHTC
+* Learning how to move data between your computer, ResearchDrive and CHTC
+* Learning how to run your first job on CHTC
+* Learning how to install bioinformatics software on CHTC
+* Share file system: the Bacteriology Databases on CHTC's /projects folder
+* Learning how to scale up your jobs
+* Learning how to manage data after your project is completed
+* Links to additional learning at UW-Madison
 
