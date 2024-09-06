@@ -38,7 +38,7 @@ Thinking about the answers to these questions will not only inform your project 
 
 To bring us to the topic of research computing, we will discuss what types of data you need, and break down your anticipated methodology into a series of steps. You can think of these steps in your workflow as “steps” to bring your raw data into the “result”, whether this is a figure, a table, or something else that is interpretable and relevant.
 
-# Your computing options at UW-Madison
+## Your computing options at UW-Madison
 
 Many bioinformatics tasks in (micro)biology require large amounts of diskspace, memory or cpus, which often are not available on a personal laptop, or even practice to run on a single lab computer. 
 
@@ -75,7 +75,31 @@ HPC is suited when each task is computationally connected to the other tasks. Us
 
 5. Do you work with sensitive data?
 
-# Rest of the guide
+## Rest of the guide
 
 The rest of this wiki page assumes that you are running analyses on a HTC system, via CHTC. We chose this as an example for the guide because it is a computing system that is available to all our researchers. However, a lot of the content here is applicable to researchers who are connecting remotely to external servers using ssh. The major steps of learning how to use the command line, transferring data between systems, and submitting jobs using a job manager (more on this later) are very common skills to be known regardless of if you are working on CHTC’s HTC system or others. For example, many of the researchers in our department have access to or use the GLBRC’s Compute Cluster, “scarcity”, which also uses the HTCondor manager to submit jobs. Each computer cluster has its policies in place regarding usage, so please visit the official documentation from each service to learn more.
 
+# Getting started with all necessary software and accounts.
+
+Many third-party tools can be downloaded onto your computer to facilitate your life.
+
+For moving files (you only need one of these)
+* Cyberduck: https://cyberduck.io/ 
+or
+* Filezilla: https://filezilla-project.org/ 
+
+For accessing servers off-campus (you will need this)
+* Global VPN: https://it.wisc.edu/services/wiscvpn/ 
+
+For accessing servers, and edit files all in one application (this is optional)
+* Visual Studio Code: https://code.visualstudio.com/ 
+
+For a simple text editor that will recognize (color) different coding languages (optional, you only need one of these)
+* BBEdit: https://www.barebones.com/products/bbedit/ (Mac)
+* Notepad++: https://notepad-plus-plus.org/ (windows)
+
+To get started, create an account on CHTC (necessary):
+https://chtc.cs.wisc.edu/uw-research-computing/form.html 
+
+Read through the CHTC guidelines (necessary): 
+https://chtc.cs.wisc.edu/uw-research-computing/user-expectations.html 
