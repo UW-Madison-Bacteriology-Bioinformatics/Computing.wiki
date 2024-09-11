@@ -1,5 +1,3 @@
-# Welcome to the Computing wiki! 
-
 On this page, you will get an overview of the steps, skills, and conceptual framework needed to get started with computing for microbiology and computational biology needs at UW-Madison. 
 
 The purpose of this wiki page is to outline the general steps that researchers in the Department of Bacteriology can follow to take advantage of high-throughput computing at UW-Madison. While such servers provide immense computing power, they can have steep learning curve before one can be able to run analyses on these servers, depending on the researcher’s prior knowledge. This document some of the general steps that I can walk you through, and the order in which different topics can be learned. 
