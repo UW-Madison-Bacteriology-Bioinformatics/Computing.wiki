@@ -69,11 +69,16 @@ HTC is suited for multiple tasks that can be run independently from each other. 
 
 HPC is suited when each task is computationally connected to the other tasks. Usually, HPC jobs require a large amount of memory to run. It is possible to run high-memory and high-cpu (~20) job on the HTC as well.
 
+This [project worksheet](https://osg-htc.org/school-2024/materials/htcondor/HTC-List-Of-Jobs.pdf) can be helpful for you to think about your project, how to break it down into the smaller steps, and identify whether HTC or HPC is more suitable for you.
+
+Most bioinformatics jobs scale well up to 20 CPUS, but performance does plateau with increased CPUS (40 or more), but it all depends on the software. For most cases, CHTC's HTC is suitable. While each job is run independently, there are some folders, like the `/staging` folder that are accessible from all machine, "simulating" an shared file system experience. More on the topic of file storage later.
+
 3. What department are you in?
 
 4. Which school/college are you in?
 
 5. Do you work with sensitive data?
+
 
 ## Rest of the guide
 
