@@ -103,3 +103,49 @@ https://chtc.cs.wisc.edu/uw-research-computing/form.html
 
 Read through the CHTC guidelines (necessary): 
 https://chtc.cs.wisc.edu/uw-research-computing/user-expectations.html 
+
+# Learning how to use the command line
+
+Learning how to use the command, or `bash` scripting will allow you to do basic tasks on the servers. The first reasons is because these servers do not have an "interactive" point-and-click interface. You will need to `ssh` (secure shell connection) to the servers, and use commands such as `mv`, `mkdir`, `cp`, `cd` to do task. 
+I recommend this asynchronous workshop from the Carpentries "Intro to the Unix Shell" : https://swcarpentry.github.io/shell-novice/
+
+You can practice these commands on your own laptop's terminal. 
+If you have access to CHTC, I encourage you to login into the access point (e.g. `ap2001.chtc.wisc.edu` or `ap2002.chtc.wisc.edu`) and try to create folders, files, and move things around in your home directory (`/home/netID`).
+
+Here are some common commands:
+* `ssh` : connect to the server: usage: ssh [netID]@ap2002.chtc.wisc.edu
+* `mkdir`: make a directory
+* `ls`: list the contents of a directory
+* `pwd`: get the path to the working directory
+* `cd` : change directory by moving to a directory
+* `mv` : moving a folder or file to a new location. can also be used to rename files
+* `cp` : copy files into a new location, or copy a file and name it something else
+* `cd ..` : move up a folder
+* `nano` : opens a text editor
+
+# Getting started with CHTC: HTC
+
+Now that you have access to an access point on CHTC, let's learn how to run a first job.
+To run a job, you will need a `.sh` (bash file extension, also called an executable file) , and a `sub` file. 
+The `.sh` file contains intructions, line by line, of your analysis.
+The `.sub` file contains information about how much resources you need to run your job. For example, how many cpus, memory or disk space will be needed.
+
+Another concept to understand is the "job scheduler", in this cased, named HTCondor. HTCondor is a software whose purpose is to take in requests from user (you), look at the requirements (what you wrote in your submit file), and find a remote machine that matches those requirements (the working node) to run your jobs on. The machine will run your jobs, not HTCondor. That said, HTCondor will be in charge of transferring any output files from the machine to your access point (`/home/username`) once it's done with the job. HTcondor will also write `.log`, `.err` and `.out` files, which can be helpful for troubleshooting.
+
+To learn about the basics of submitting a job, follow this tutorial: 
+https://chtc.cs.wisc.edu/uw-research-computing/htcondor-job-submission
+
+In this example, above, you are submitting 3 jobs that say "hello world". In a real bioinformatics projects, we will need specialized software. The next section will tell you about how to install software on CHTC. 
+
+# Managing data
+
+
+
+# How to use software on CHTC
+
+
+
+
+
+
+
