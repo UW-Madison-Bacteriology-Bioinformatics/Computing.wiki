@@ -154,13 +154,21 @@ General htcondor commands to know:
 
 # Managing data
 
-Conceptually, 
+Data organization is essential in bioinformatics. Since we are working with multiple files, scripts, outputs, and reports, and also on multiple machines, we need to find a way to keep track of everything. 
+
+The first thing to know is what "storage" locations we have access to, and what their purposes are. Some of them are for active jobs, while others are are archiving data. Some are more suited for day to day analysis (such as your laptop). 
 
 1. CHTC's `/home/netID` (less than 50GB): this is the home folder on your access point. It is where your `.sh` and `.sub` files live. This is also where your HTcondor `log`, `err` and `out` files are:
 2. CHTC's `/staging/netID` (depends on amount requested): this is a folder that needs to be requested. https://chtc.cs.wisc.edu/uw-research-computing/file-avail-largedata It is provided based on needs. This is a location to put your large input files (e.g. fastq.gz), output files, and where `.sif` container images are. As mentioned in the guidelines, please remove any input or output files as your jobs completes, because this location is not backed up, and should not be used as a storage space.
 2. Your Laptop (probably around 250GB, 500GB, 1TB or 2TB): 
 3. Research Drive (25TB): This would be a good place to keep copies of your raw input and output files that are large, and result from your computational analyses. Each PI has a folder with 25TB. Most PIs organize it so that each student in the lab have a subfolder within the ResearchDrive. You can move data directly between CHTC /staging and the ResearchDrive using Globus.
-4. S3 Storage Object: 
+4. S3 Storage Object:
+
+## Moving data between these locations
+
+At multiple points in your research, you will need to move data around. You can use the command line (e.g `scp` command) to quickly transfer files between your laptop and chtc. You can also use FileZilla or Cyberduck, mentioned in the Software Section above, if you prefer a drag-and-drop method.
+
+However, if you are moving very large files (e.g. hundreds of GBs), you can learn how to use Globus. We use Globus to transfer large files because otherwise, if the internet goes down, or your laptop automatically sleeps/closes, you file transfer can be "corrupted" (in other words, didn't transfer fully and there are errors).  
 
 _Additional Resources:_
 * https://it.wisc.edu/services/researchdrive/
@@ -168,6 +176,8 @@ _Additional Resources:_
 * https://it.wisc.edu/services/storage-object-s3/
 * Moving files between CHTC and Research Drive: https://chtc.cs.wisc.edu/uw-research-computing/globus
 * Moving files between CHTC and your Computer: https://chtc.cs.wisc.edu/uw-research-computing/transfer-files-computer
+
+
 
 # How to use software on CHTC
 
