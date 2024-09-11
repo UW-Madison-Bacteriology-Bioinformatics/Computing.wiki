@@ -142,9 +142,32 @@ https://chtc.cs.wisc.edu/uw-research-computing/htcondor-job-submission
 
 In this example, above, you are submitting 3 jobs that say "hello world". In a real bioinformatics projects, we will need specialized software. The next section will tell you about how to install software on CHTC. 
 
+General htcondor commands to know:
+
+* `condor_submit <file.sub>` : to submit a file
+* `condor_submit -i <file.sub>` : to submit a file interactively
+* `condor_q` : to look at the submitted jobs' statuses (e.g. hold, running, idle, jobID)
+* `condor_ssh_to_job <job.ID>` : to "enter" into the execute node that your job is running on, can use commands like `ls`, `cd`, etc. to view how the job is doing. please type `exit` to exit out of the machine.
+* `condor_tail <job.ID>`: prints to the screen the last few lines of the `.out` file associated with your job
+* `condor_rm <job.ID>` : removes a job from the queue (cancels it)
+* `condor_submit --batch-name <name> <file.sub>` : if using a submit file that submits multiple jobs at once, you can give an informative name to the batch. For example, if you run FASTQC on multiple samples, name it `fastqc` so that when you type `condor_q` you can tell what the jobs refer too. 
+
 # Managing data
 
+Conceptually, 
 
+1. CHTC's `/home/netID` (less than 50GB): this is the home folder on your access point. It is where your `.sh` and `.sub` files live. This is also where your HTcondor `log`, `err` and `out` files are:
+2. CHTC's `/staging/netID` (depends on amount requested): this is a folder that needs to be requested. https://chtc.cs.wisc.edu/uw-research-computing/file-avail-largedata It is provided based on needs. This is a location to put your large input files (e.g. fastq.gz), output files, and where `.sif` container images are. As mentioned in the guidelines, please remove any input or output files as your jobs completes, because this location is not backed up, and should not be used as a storage space.
+2. Your Laptop (probably around 250GB, 500GB, 1TB or 2TB): 
+3. Research Drive (25TB): This would be a good place to keep copies of your raw input and output files that are large, and result from your computational analyses. Each PI has a folder with 25TB. Most PIs organize it so that each student in the lab have a subfolder within the ResearchDrive. You can move data directly between CHTC /staging and the ResearchDrive using Globus.
+4. S3 Storage Object: 
+
+_Additional Resources:_
+* https://it.wisc.edu/services/researchdrive/
+* https://it.wisc.edu/services/globus/
+* https://it.wisc.edu/services/storage-object-s3/
+* Moving files between CHTC and Research Drive: https://chtc.cs.wisc.edu/uw-research-computing/globus
+* Moving files between CHTC and your Computer: https://chtc.cs.wisc.edu/uw-research-computing/transfer-files-computer
 
 # How to use software on CHTC
 
